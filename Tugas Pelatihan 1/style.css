@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: white;
+}
+
+ul {
+  list-style-type: none;
+  overflow: hidden;
+  background-color: black;
+  padding: 0;
+  margin: 0;
+}
+
+.judul {
+  float: left;
+}
+
+.nav {
+  float: right;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 18px 22px;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+ul li a:hover {
+  background-color: grey;
+}
+
+.container {
+  margin: 0 auto;
+  padding: 0;
+  background-color: black;
+}
+
+.hero {
+  margin: 0;
+  padding: 0;
+}
+
+.hero .main-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.galeri {
+  padding: 20px;
+  background-color: black;
+}
+
+.galeri-flex-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.galeri-item {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+}
+
+.galeri-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  box-sizing: border-box;
+}
+
+.about {
+  padding: 30px;
+  border-top: 3px solid white;
+  border-bottom: 3px solid white;
+}
+
+.about h2 {
+  color: white;
+  margin-bottom: 15px;
+}
+
+.about p {
+  line-height: 1.6;
+  color: white;
+  text-align: justify;
+}
+
+.foot {
+  background-color: black;
+  color: white;
+  padding: 5px 0;
+  text-align: center;
+}
+
+.footer-link {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.footer-link:hover {
+  color: grey;
+}
